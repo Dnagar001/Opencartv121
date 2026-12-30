@@ -1,0 +1,2 @@
+Cd C:\Workspaces\Java Automation\Opencartv121
+mvn test

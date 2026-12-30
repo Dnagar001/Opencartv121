@@ -1,0 +1,67 @@
+2026-12-30 16:24:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Workspaces\Java Automation\Opencartv121\grouping.xml
+
+2026-12-30 16:24:40 INFO  TC001_AccountRegistrationTest:50 - Starting browser initialization...
+2026-12-30 16:24:40 INFO  TC002_LoginTest:50 - Starting browser initialization...
+2026-12-30 16:25:52 INFO  Utils:112 - [TestNG] Running:
+  C:\Workspaces\Java Automation\Opencartv121\master.xml
+
+2026-12-30 16:25:52 INFO  TC003_LoginDDT:50 - Starting browser initialization...
+2026-12-30 16:30:04 INFO  Utils:112 - [TestNG] Running:
+  C:\Workspaces\Java Automation\Opencartv121\master.xml
+
+2026-12-30 16:30:04 INFO  TC003_LoginDDT:50 - Starting browser initialization...
+2026-12-30 16:31:11 INFO  Utils:112 - [TestNG] Running:
+  C:\Workspaces\Java Automation\Opencartv121\grouping.xml
+
+2026-12-30 16:31:11 INFO  TC001_AccountRegistrationTest:50 - Starting browser initialization...
+2026-12-30 16:31:11 INFO  TC002_LoginTest:50 - Starting browser initialization...
+2026-12-30 16:33:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Workspaces\Java Automation\Opencartv121\master.xml
+
+2026-12-30 16:33:01 INFO  TC003_LoginDDT:50 - Starting browser initialization...
+2026-12-30 16:33:26 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 16:33:26 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 16:33:30 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 16:33:31 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 16:33:31 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 16:33:43 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 16:33:44 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 16:33:44 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 16:33:57 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 16:33:57 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 16:33:57 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 16:34:09 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 16:34:10 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 16:34:10 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 16:34:14 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:10:31 INFO  TC003_LoginDDT:50 - Starting browser initialization...
+2026-12-30 17:10:50 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 17:10:50 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 17:10:54 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:10:55 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 17:10:55 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 17:11:09 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:11:10 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 17:11:10 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 17:11:22 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:11:22 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 17:11:22 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 17:11:34 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:11:35 INFO  TC003_LoginDDT:38 - Browser reset completed for next test data.
+2026-12-30 17:11:35 INFO  TC003_LoginDDT:44 - **** Starting TC003_LoginDDT *****
+2026-12-30 17:11:38 INFO  TC003_LoginDDT:100 - **** Finished TC003_LoginDDT *****
+2026-12-30 17:52:55 INFO  TC001_AccountRegistrationTest:50 - Starting browser initialization...
+2026-12-30 17:53:05 INFO  TC001_AccountRegistrationTest:14 - *****Starting TC001_AccountRegistrationTest*****
+2026-12-30 17:53:05 INFO  TC001_AccountRegistrationTest:18 - Clicked on MyAccount Link
+2026-12-30 17:53:07 INFO  TC001_AccountRegistrationTest:21 - Clicked on Register Link
+2026-12-30 17:53:07 INFO  TC001_AccountRegistrationTest:25 - Providing customer deatils...
+2026-12-30 17:53:08 INFO  TC001_AccountRegistrationTest:37 - Validating expected message..
+2026-12-30 17:53:09 INFO  TC001_AccountRegistrationTest:48 - ***** Finished TC001_AccountRegistrationonTest *****
+2026-12-30 17:53:09 INFO  TC002_LoginTest:50 - Starting browser initialization...
+2026-12-30 17:53:13 INFO  TC002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-12-30 17:53:13 INFO  TC002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-12-30 17:53:14 INFO  TC002_LoginTest:26 - clicked on login link under myaccount..
+2026-12-30 17:53:14 INFO  TC002_LoginTest:30 - Entering valid email and password..
+2026-12-30 17:53:15 INFO  TC002_LoginTest:34 - clicked on ligin button..
+2026-12-30 17:53:15 INFO  TC002_LoginTest:50 - **** Finished TC_002_LoginTest  ****
